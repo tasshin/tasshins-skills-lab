@@ -1,0 +1,14 @@
+{
+  "name": "tasshins-skills-lab",
+  "owner": {
+    "name": "Tasshin Fogleman"
+  },
+  "description": "Experimental agent skills by Tasshin Fogleman. Potentially untested.",
+  "plugins": [
+    {
+      "name": "tasshins-skills-lab",
+      "source": "./",
+      "description": "Experimental agent skills for writing, reading, learning, reflection and making software. Potentially untested."
+    }
+  ]
+}

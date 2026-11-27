@@ -1,0 +1,9 @@
+{
+  "name": "tasshins-skills-lab",
+  "version": "0.1.0",
+  "description": "Experimental agent skills for writing, reading, learning, reflection and making software. Potentially untested.",
+  "author": {
+    "name": "Tasshin Fogleman"
+  },
+  "license": "MIT"
+}
